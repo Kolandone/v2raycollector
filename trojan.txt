@@ -1,0 +1,1 @@
+trojan://d02ee74b-e694-4f24-9262-fa36423b3fd8@ir.g-boot.ir:443?security=reality&pbk=KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE&headerType=none&fp=chrome&type=tcp&sni=www.yahoo.com&sid=9a597f16c2171bab#

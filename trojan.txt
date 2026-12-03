@@ -1,0 +1,1 @@
+trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?path=%2Fwss&security=tls&alpn=http%2F1.1&insecure=0&host=gtavi.xelviro.ir&fp=firefox&type=ws&allowInsecure=0&sni=gtavi.xelviro.ir#%40ConfigV2RayNG

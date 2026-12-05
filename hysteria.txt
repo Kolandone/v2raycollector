@@ -1,2 +1,0 @@
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337/?insecure=1&sni=off#%F0%9F%9B%9C33@oneclickvpnkeys
-hysteria2://b84969fc-0d7d-428e-ac67-68feccfa2559@92.242.165.141:8443/?sni=speedtestmark.com#%F0%9F%9B%9C39@oneclickvpnkeys

@@ -1,1 +1,7 @@
-trojan://fcfe033b-0003-4c58-9d96-c5132353a17a@jp2.e4b593af-e26c-4ff1-9b02-d699594d7bbb.02444020.the-best-airport.com:443/?type=tcp&security=tls&sni=new.download.the-best-airport.com#[14296
+trojan://1sUm9iYpsjLCOC9THsL9cg@ipfast.kingmna.com:443?type=ws&host=filasi554.global.ssl.fastly.net.&path=/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER&security=tls&sni=cdn.akamai.steamstatic.com&pcs=CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E&fp=chrome#%F0%9F%87%BA%F0%9F%87%B8@NOFILTERING2
+trojan://1sUm9iYpsjLCOC9THsL9cg@ipfast.kingmna.com:443?type=ws&host=fila…
+trojan://7b3109586b86483e3cfbe7acf298df37@77.216.138.73:2083?alpn=h2%2Chttp%2F1.1&fp=firefox&sni=v.bitfabric.cam#%F0%9F%9A%B996@oneclickvpnkeys
+trojan://86b37665aed94eb0e1673363e9ea4b6b@77.216.141.104:2083?alpn=h2%2Chttp%2F1.1&fp=firefox&sni=v2.bitfabric.cam#%F0%9F%9A%B913@oneclickvpnkeys
+trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@136.176.67.243:8443?alpn=http%2F1.1&fp=firefox&sni=fr.pipewer.com#%F0%9F%9A%B912@oneclickvpnkeys
+trojan://96Kz7fDeXH61D1-Cmab2ohzNr5FkyhFY@185.141.60.248:8443?alpn=h2%2Chttp%2F1.1&fp=safari&sni=bg.cloudload.org#%F0%9F%9A%B945@oneclickvpnkeys
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?sni=hk.catxstar.com#%F0%9F%9A%B961@oneclickvpnkeys

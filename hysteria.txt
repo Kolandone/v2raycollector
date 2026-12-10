@@ -1,0 +1,2 @@
+hysteria2://ai8f50xzr51p6qwn@itxa1poj.zibayeman.com:31229?security=tls&obfs=salamander&alpn=h2%2Chttp%2F1.1%2Ch3&obfs-password=3o2w8n0teyh0syjs&insecure=0&sni=itxa1poj.zibayeman.com#@ICV2RAY
+hysteria2://psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY@49.12.106.247:8443?security=tls&obfs=salamander&obfs-password=bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI&insecure=0&sni=49.12.106.247#@ICV2RAY

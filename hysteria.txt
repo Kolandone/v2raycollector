@@ -1,0 +1,2 @@
+hysteria2://121c1466-88d1-4747-8a3a-90cdfe6c9c01@150.241.107.130:443/?sni=play2.garden-notes.casa#%F0%9F%A7%8A1@oneclickvpnkrys
+hysteria2://f25f19f29ce3fb53a35bf1b35b452a43@129.159.156.109:50160/?insecure=1&sni=www.bing.com#%F0%9F%A7%8A94@oneclickvpnkrys

@@ -1,4 +1,0 @@
-trojan://7791bb300c8e7840b29e95b062148425@154.23.160.126:8444?allowInsecure=1&fp=chrome#%F0%9F%93%B6100@oneclickvpnkeys
-trojan://UX82473651@logical-kodiak.otter826.click:443?allowInsecure=1#%F0%9F%93%B672@oneclickvpnkeys
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?allowInsecure=1&fp=chrome#%E2%9D%87%EF%B8%8F5@oneclickvpnkeys
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#%E2%9D%87%EF%B8%8F3@oneclickvpnkeys

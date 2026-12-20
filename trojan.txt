@@ -1,1 +1,2 @@
-trojan://fcfe033b-0003-4c58-9d96-c5132353a17a@jp2.e4b593af-e26c-4ff1-9b02-d699594d7bbb.02444020.the-best-airport.com:443/?type=tcp&security=tls&sni=new.download.the-best-airport.com#[14296
+trojan://4mq9w5ckqw3ewbdg@staticxfastline.taymaztest.ir:16200?path=%2Fbiyasd&security=tls&alpn=http%2F1.1&insecure=0&host=staticxfastline.taymaztest.ir&fp=chrome&type=ws&allowInsecure=0&sni=staticxfastline.taymaztest.ir#t.me%2FV2rayNGX
+trojan://4mq9w5ckqw3ewbdg@staticxfastline.taymaztest.ir:16200?path=%2Fbiyasd&security=tls&alpn=http%2F1.1&insecure=0&host=staticxfastline.taymaztest.ir&fp=chrome&type=ws&allowInsecure=0&sni=staticxfastline.taymaztest.ir#t.me%2FV2rayNGX…

@@ -1,2 +1,0 @@
-socks://Og@185.180.131.192:9999#t.me%2FV2rayNGX
-socks://dWZDb2JoeWR6NFdkOkpkRmxyWmhxSFA@69.16.157.244:1080#t.me%2FV2rayNGX
